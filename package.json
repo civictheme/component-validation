@@ -1,0 +1,16 @@
+{
+  "name": "component-validation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tools to validate single directory components in Drupal",
+  "workspaces": [
+    "validate-overridden-components",
+    "component-smoke-test"
+  ],
+  "scripts": {
+    "configure": "node configure.js",
+    "sync-props": "npm run sync-props --workspace=validate-overridden-components",
+    "sync-props:dry-run": "npm run sync-props:dry-run --workspace=validate-overridden-components",
+    "smoke-test": "npm run smoke-test --workspace=component-smoke-test"
+  }
+}

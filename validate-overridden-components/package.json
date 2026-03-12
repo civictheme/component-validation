@@ -1,0 +1,13 @@
+{
+  "name": "civictheme-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tools for managing CivicTheme SDC component overrides",
+  "scripts": {
+    "sync-props": "node sync-component-props.js",
+    "sync-props:dry-run": "node sync-component-props.js --dry-run"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
