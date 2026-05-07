@@ -1,0 +1,14 @@
+{
+  "name": "component-prop-updater",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generate API change reports between CivicTheme uikit releases and reconcile sub-theme component overrides against them.",
+  "type": "module",
+  "scripts": {
+    "diff": "node component-api-diff.js",
+    "check": "node check-subtheme-overrides.js"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}

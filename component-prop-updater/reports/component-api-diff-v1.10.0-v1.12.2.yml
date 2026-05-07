@@ -1,0 +1,784 @@
+from: v1.10.0
+to: v1.12.2
+generated_at: '2026-05-07T00:57:18.919Z'
+components:
+  - category: 00-base
+    component: datetime
+    path: packages/sdc/components/00-base/datetime/datetime.component.yml
+    title: DateTime
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 00-base
+    component: grid
+    path: packages/sdc/components/00-base/grid/grid.component.yml
+    title: Grid
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 00-base
+    component: icon
+    path: packages/sdc/components/00-base/icon/icon.component.yml
+    title: Icon
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 00-base
+    component: item-list
+    path: packages/sdc/components/00-base/item-list/item-list.component.yml
+    title: Item List
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 00-base
+    component: layout
+    path: packages/sdc/components/00-base/layout/layout.component.yml
+    title: Layout
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 00-base
+    component: menu
+    path: packages/sdc/components/00-base/menu/menu.component.yml
+    title: Menu
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 00-base
+    component: text-icon
+    path: packages/sdc/components/00-base/text-icon/text-icon.component.yml
+    title: Text Icon
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: button
+    path: packages/sdc/components/01-atoms/button/button.component.yml
+    title: Button
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: checkbox
+    path: packages/sdc/components/01-atoms/checkbox/checkbox.component.yml
+    title: Checkbox
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: chip
+    path: packages/sdc/components/01-atoms/chip/chip.component.yml
+    title: Chip
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: content-link
+    path: packages/sdc/components/01-atoms/content-link/content-link.component.yml
+    title: Content Link
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: field-description
+    path: packages/sdc/components/01-atoms/field-description/field-description.component.yml
+    title: Field Description
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: field-message
+    path: packages/sdc/components/01-atoms/field-message/field-message.component.yml
+    title: Field Message
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: fieldset
+    path: packages/sdc/components/01-atoms/fieldset/fieldset.component.yml
+    title: Fieldset
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: heading
+    path: packages/sdc/components/01-atoms/heading/heading.component.yml
+    title: Heading
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: iframe
+    path: packages/sdc/components/01-atoms/iframe/iframe.component.yml
+    title: Iframe
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: image
+    path: packages/sdc/components/01-atoms/image/image.component.yml
+    title: Image
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: input
+    path: packages/sdc/components/01-atoms/input/input.component.yml
+    title: Input
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: label
+    path: packages/sdc/components/01-atoms/label/label.component.yml
+    title: Label
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: link
+    path: packages/sdc/components/01-atoms/link/link.component.yml
+    title: Link
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: paragraph
+    path: packages/sdc/components/01-atoms/paragraph/paragraph.component.yml
+    title: Paragraph
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: popover
+    path: packages/sdc/components/01-atoms/popover/popover.component.yml
+    title: Popover
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: radio
+    path: packages/sdc/components/01-atoms/radio/radio.component.yml
+    title: Radio
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: select
+    path: packages/sdc/components/01-atoms/select/select.component.yml
+    title: Select
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: table
+    path: packages/sdc/components/01-atoms/table/table.component.yml
+    title: Table
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: tag
+    path: packages/sdc/components/01-atoms/tag/tag.component.yml
+    title: Tag
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: textarea
+    path: packages/sdc/components/01-atoms/textarea/textarea.component.yml
+    title: Textarea
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: textfield
+    path: packages/sdc/components/01-atoms/textfield/textfield.component.yml
+    title: Textfield
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 01-atoms
+    component: video
+    path: packages/sdc/components/01-atoms/video/video.component.yml
+    title: Video
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: accordion
+    path: packages/sdc/components/02-molecules/accordion/accordion.component.yml
+    title: Accordion
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: attachment
+    path: packages/sdc/components/02-molecules/attachment/attachment.component.yml
+    title: Attachment
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: back-to-top
+    path: packages/sdc/components/02-molecules/back-to-top/back-to-top.component.yml
+    title: Back to Top
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: basic-content
+    path: packages/sdc/components/02-molecules/basic-content/basic-content.component.yml
+    title: Basic Content
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: breadcrumb
+    path: packages/sdc/components/02-molecules/breadcrumb/breadcrumb.component.yml
+    title: Breadcrumb
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: callout
+    path: packages/sdc/components/02-molecules/callout/callout.component.yml
+    title: Callout
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: event-card
+    path: packages/sdc/components/02-molecules/event-card/event-card.component.yml
+    title: Event Card
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: fast-fact-card
+    path: packages/sdc/components/02-molecules/fast-fact-card/fast-fact-card.component.yml
+    title: Fast Fact Card
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: field
+    path: packages/sdc/components/02-molecules/field/field.component.yml
+    title: Field
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: figure
+    path: packages/sdc/components/02-molecules/figure/figure.component.yml
+    title: Figure
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: group-filter
+    path: packages/sdc/components/02-molecules/group-filter/group-filter.component.yml
+    title: Group Filter
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: inline-filter
+    path: packages/sdc/components/02-molecules/inline-filter/inline-filter.component.yml
+    title: Inline Filter
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: logo
+    path: packages/sdc/components/02-molecules/logo/logo.component.yml
+    title: Logo
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: map
+    path: packages/sdc/components/02-molecules/map/map.component.yml
+    title: Map
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: navigation-card
+    path: packages/sdc/components/02-molecules/navigation-card/navigation-card.component.yml
+    title: Navigation Card
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: next-step
+    path: packages/sdc/components/02-molecules/next-step/next-step.component.yml
+    title: Next Step
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: pagination
+    path: packages/sdc/components/02-molecules/pagination/pagination.component.yml
+    title: Pagination
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: promo-card
+    path: packages/sdc/components/02-molecules/promo-card/promo-card.component.yml
+    title: Promo Card
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: publication-card
+    path: packages/sdc/components/02-molecules/publication-card/publication-card.component.yml
+    title: Publication Card
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: search
+    path: packages/sdc/components/02-molecules/search/search.component.yml
+    title: Search
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: service-card
+    path: packages/sdc/components/02-molecules/service-card/service-card.component.yml
+    title: Service Card
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: single-filter
+    path: packages/sdc/components/02-molecules/single-filter/single-filter.component.yml
+    title: Single Filter
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: snippet
+    path: packages/sdc/components/02-molecules/snippet/snippet.component.yml
+    title: Snippet
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: social-links
+    path: packages/sdc/components/02-molecules/social-links/social-links.component.yml
+    title: Social Links
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: subject-card
+    path: packages/sdc/components/02-molecules/subject-card/subject-card.component.yml
+    title: Subject Card
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: table-of-contents
+    path: packages/sdc/components/02-molecules/table-of-contents/table-of-contents.component.yml
+    title: Table of Contents
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: tabs
+    path: packages/sdc/components/02-molecules/tabs/tabs.component.yml
+    title: Tabs
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: tag-list
+    path: packages/sdc/components/02-molecules/tag-list/tag-list.component.yml
+    title: Tag List
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: tooltip
+    path: packages/sdc/components/02-molecules/tooltip/tooltip.component.yml
+    title: Tooltip
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 02-molecules
+    component: video-player
+    path: packages/sdc/components/02-molecules/video-player/video-player.component.yml
+    title: Video Player
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: alert
+    path: packages/sdc/components/03-organisms/alert/alert.component.yml
+    title: Alert
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: banner
+    path: packages/sdc/components/03-organisms/banner/banner.component.yml
+    title: Banner
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: campaign
+    path: packages/sdc/components/03-organisms/campaign/campaign.component.yml
+    title: Campaign
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: footer
+    path: packages/sdc/components/03-organisms/footer/footer.component.yml
+    title: Footer
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: header
+    path: packages/sdc/components/03-organisms/header/header.component.yml
+    title: Header
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: list
+    path: packages/sdc/components/03-organisms/list/list.component.yml
+    title: List
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: message
+    path: packages/sdc/components/03-organisms/message/message.component.yml
+    title: Message
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: mobile-navigation-close
+    path: packages/sdc/components/03-organisms/mobile-navigation/mobile-navigation-close.component.yml
+    title: Mobile Navigation Close
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: mobile-navigation-menu
+    path: packages/sdc/components/03-organisms/mobile-navigation/mobile-navigation-menu.component.yml
+    title: Mobile Navigation Menu
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: mobile-navigation-trigger
+    path: packages/sdc/components/03-organisms/mobile-navigation/mobile-navigation-trigger.component.yml
+    title: Mobile Navigation Trigger
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: mobile-navigation
+    path: packages/sdc/components/03-organisms/mobile-navigation/mobile-navigation.component.yml
+    title: Mobile Navigation
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: navigation
+    path: packages/sdc/components/03-organisms/navigation/navigation.component.yml
+    title: Navigation
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: promo
+    path: packages/sdc/components/03-organisms/promo/promo.component.yml
+    title: Promo
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: side-navigation
+    path: packages/sdc/components/03-organisms/side-navigation/side-navigation.component.yml
+    title: Side Navigation
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: skip-link
+    path: packages/sdc/components/03-organisms/skip-link/skip-link.component.yml
+    title: Skip Link
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: slide
+    path: packages/sdc/components/03-organisms/slider/slide.component.yml
+    title: Slider Slide
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: slider
+    path: packages/sdc/components/03-organisms/slider/slider.component.yml
+    title: Slider
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 03-organisms
+    component: webform
+    path: packages/sdc/components/03-organisms/webform/webform.component.yml
+    title: Webform
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
+  - category: 04-templates
+    component: page
+    path: packages/sdc/components/04-templates/page/page.component.yml
+    title: Page Template
+    change: added
+    props_added: []
+    props_removed: []
+    props_changed: []
+    slots_added: []
+    slots_removed: []
