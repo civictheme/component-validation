@@ -4,6 +4,7 @@
   "private": true,
   "description": "Smoke-test CivicTheme component pages for HTTP errors",
   "scripts": {
-    "smoke-test": "node smoke-test.js"
+    "smoke-test": "node smoke-test.js",
+    "smoke-test:configure": "node configure.js"
   }
 }
