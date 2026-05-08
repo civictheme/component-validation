@@ -8,7 +8,7 @@ const MAX_ERROR_BODY = 2000;
 
 function loadConfig() {
   if (!fs.existsSync(CONFIG_PATH)) {
-    console.error('Configuration not found. Run "npm run configure" first.');
+    console.error('Configuration not found. Run "npm run smoke-test:configure -- <baseUrl>" first.');
     process.exit(1);
   }
 
